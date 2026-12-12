@@ -1,330 +1,224 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Personal Page</title>
-<style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="李奕贤的个人主页：南京大学金融工程，关注凸性理论、量化金融与机器学习。">
+  <meta name="theme-color" content="#777364">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23777364'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia' font-style='italic' font-size='30' fill='%23f8f7f1'%3ELy%3C/text%3E%3C/svg%3E">
+  <title>李奕贤 · LI YIXIAN</title>
+  <style>
     :root {
-        --nju: #6f2c91;
-        --nju-dark: #40174f;
-        --nju-mid: #55207a;
-        --nju-light: #8e4bb0;
-        --text: #333;
-        --muted: #666;
-        --faint: #999;
-        --line: #eaeaea;
-        --bg: #fafafa;
+      --paper: #fdfdfb;
+      --ink: #292a27;
+      --muted: #686a63;
+      --line: #dedfd8;
+      --masthead: #777364;
+      --masthead-ink: #f8f7f1;
+      --section: #b98532;
+      --nju: #642580;
+      --nju-dark: #46175b;
+      --content: 1120px;
     }
 
     * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
+    html { scroll-behavior: smooth; scroll-padding-top: 32px; }
     body {
-        font-family: "SimSun", "宋体", "Songti SC", "Noto Serif CJK SC", serif;
-        font-size: 17px;
-        line-height: 1.8;
-        max-width: 720px;
-        margin: 0 auto;
-        padding: 0 1.5rem 3rem;
-        color: var(--text);
-        background-color: var(--bg);
-        -webkit-font-smoothing: antialiased;
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Times New Roman", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
+      font-size: 17px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
     }
+    a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+    a:hover { color: var(--nju); }
+    a:focus-visible { outline: 3px solid #d3a14d; outline-offset: 5px; }
+    .skip-link {
+      position: fixed; left: 16px; top: 12px; z-index: 10;
+      transform: translateY(-180%); padding: 8px 14px;
+      background: var(--paper); color: var(--ink);
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .wrap { width: min(calc(100% - 64px), var(--content)); margin-inline: auto; }
 
-    /* ---------- 导航栏 ---------- */
-    nav {
-        position: sticky;
-        top: 0;
-        z-index: 20;
-        text-align: center;
-        padding: 1.1rem 0;
-        margin-bottom: 2.5rem;
-        background: rgba(250, 250, 250, 0.92);
-        backdrop-filter: blur(8px);
-        -webkit-backdrop-filter: blur(8px);
-        border-bottom: 1px solid var(--line);
+    .masthead { background: var(--masthead); color: var(--masthead-ink); }
+    .masthead-inner {
+      min-height: 152px; display: flex; align-items: center;
+      justify-content: space-between; gap: 40px; padding-block: 28px;
     }
-    nav a {
-        margin: 0 0.9rem;
-        color: var(--nju);
-        text-decoration: none;
-        font-size: 0.95rem;
-        letter-spacing: 0.08em;
-        padding-bottom: 3px;
-        border-bottom: 1px solid transparent;
-        transition: border-color 0.2s ease;
+    .identity { display: flex; align-items: center; gap: 18px; }
+    .monogram {
+      width: 72px; height: 72px; display: grid; place-items: center;
+      border: 1px solid rgba(248,247,241,.58); border-radius: 50%;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 27px; font-style: italic; letter-spacing: -.08em;
     }
-    nav a:hover,
-    nav a.active {
-        border-bottom-color: var(--nju);
-        text-decoration: none;
+    .name { margin: 0; font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 20px; line-height: 1.3; letter-spacing: .035em; }
+    .name span { margin-left: 8px; font-weight: 400; }
+    .motto { margin: 7px 0 0; font-size: 15px; font-style: italic; opacity: .88; }
+    .nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 34px; }
+    .nav a {
+      min-height: 44px; display: inline-flex; align-items: center;
+      color: var(--masthead-ink); text-decoration: none;
+      font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 16px; border-bottom: 1px solid transparent;
     }
+    .nav a:hover, .nav a[aria-current="true"] { border-bottom-color: currentColor; color: #fff; }
 
-    /* ---------- 个人简介（左对齐，纯黑文字） ---------- */
-    .profile {
-        text-align: left;
-        margin: 2rem 0 3.5rem;
+    main { padding-bottom: 72px; }
+    section { padding-top: 54px; }
+    .page-title, .section-title {
+      font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-weight: 500; letter-spacing: -.025em;
     }
-    .profile h1 {
-        font-size: 2rem;
-        font-weight: bold;
-        margin: 0;
-        color: #000;
-        letter-spacing: 0.08em;
-    }
-    .profile h1::after {
-        content: "";
-        display: block;
-        width: 100%;
-        height: 3px;
-        margin: 0.95rem 0 0;
-        border-radius: 2px;
-        background: linear-gradient(90deg, var(--nju), var(--nju-light));
-    }
-    .profile .affiliation {
-        color: #000; /* 改为纯黑 */
-        font-size: 1rem;
-        margin: 1.1rem 0 0.2rem;
-        letter-spacing: 0.03em;
-    }
-    .profile .interests {
-        color: #000; /* 改为纯黑 */
-        font-size: 0.95rem;
-        margin: 0.6rem 0;
-    }
-    .profile .contact {
-        margin-top: 1rem;
-        font-size: 0.95rem;
-        color: #000; /* 改为纯黑 */
-    }
-    .profile .contact a {
-        color: var(--nju);
-        text-decoration: none;
-        border-bottom: 1px solid rgba(111, 44, 145, 0.25);
-        transition: border-color 0.2s ease;
-    }
-    .profile .contact a:hover {
-        border-bottom-color: var(--nju);
-        text-decoration: none;
-    }
+    .page-title { margin: 0 0 32px; font-size: clamp(46px, 6vw, 76px); line-height: 1.1; }
+    .section-title { margin: 0 0 24px; color: var(--section); font-size: clamp(28px, 3.3vw, 42px); line-height: 1.2; }
+    .about-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: 80px; align-items: start; }
+    .about-copy { max-width: 720px; }
+    .about-copy p { margin: 0 0 20px; }
+    .about-copy .english { color: var(--muted); font-size: 16px; line-height: 1.7; }
+    .details { margin: 5px 0 0; font-size: 15px; }
+    .details div { padding: 13px 0; border-top: 1px solid var(--line); }
+    .details dt { margin-bottom: 3px; color: var(--muted); font-family: Arial, "PingFang SC", sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+    .details dd { margin: 0; }
+    .details a { color: var(--nju); overflow-wrap: anywhere; }
 
-    /* ---------- 板块标题 ---------- */
-    h2 {
-        margin: 2.8rem 0 1rem;
-        color: var(--nju);
-        font-size: 1.22rem;
-        font-weight: bold;
-        letter-spacing: 0.06em;
-        padding-left: 0.75rem;
-        border-left: 4px solid var(--nju);
-        scroll-margin-top: 5rem;
-    }
+    .news-list { list-style: none; margin: 0; padding: 0; }
+    .news-list li { display: grid; grid-template-columns: 120px 1fr; gap: 24px; padding: 16px 0; border-top: 1px solid var(--line); }
+    .news-list li:last-child { border-bottom: 1px solid var(--line); }
+    .date { color: var(--muted); font-size: 15px; white-space: nowrap; }
+    .news-list p { margin: 0; }
+    .news-list a { color: var(--nju); }
 
-    main { text-align: left; }
+    .research-intro { max-width: 760px; margin: 0 0 28px; }
+    .research-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--ink); }
+    .research-list li { display: grid; grid-template-columns: 220px 1fr; gap: 32px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+    .research-list h3 { margin: 0; font-size: 21px; font-weight: 600; }
+    .research-list p { margin: 0; color: var(--muted); }
 
-    a { color: var(--nju); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    .notes-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--ink); }
+    .notes-list li { padding: 25px 0; border-bottom: 1px solid var(--line); }
+    .note-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; }
+    .note-heading h3 { margin: 0; font-size: 21px; font-weight: 600; }
+    .note-version { color: var(--muted); font-size: 14px; white-space: nowrap; }
+    .note-description { margin: 7px 0 10px; color: var(--muted); max-width: 760px; }
+    .text-link { color: var(--nju); font-size: 15px; }
+    .text-link::after { content: "  ↗"; font-family: Arial, sans-serif; }
 
-    /* ---------- 学生工作与社团 ---------- */
-    .service-list {
-        list-style: none;
-        padding: 0;
-        margin: 1.2rem 0 0;
-        display: grid;
-        gap: 0.9rem;
-    }
-    .service-list li {
-        position: relative;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 1rem;
-        padding: 1.15rem 1.4rem 1.15rem 1.7rem;
-        border-radius: 12px;
-        color: #fff;
-        background: linear-gradient(135deg, #6f2c91 0%, #55207a 55%, #40174f 100%);
-        box-shadow: 0 4px 14px rgba(111, 44, 145, 0.22);
-        overflow: hidden;
-        transition: transform 0.25s ease, box-shadow 0.25s ease;
-    }
-    .service-list li::before {
-        content: "";
-        position: absolute;
-        left: 0;
-        top: 0;
-        bottom: 0;
-        width: 4px;
-        background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.25) 100%);
-    }
-    .service-list li::after {
-        content: "";
-        position: absolute;
-        right: -45px;
-        top: -55px;
-        width: 150px;
-        height: 150px;
-        border-radius: 50%;
-        background: rgba(255, 255, 255, 0.07);
-        pointer-events: none;
-    }
-    .service-list li:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 10px 26px rgba(111, 44, 145, 0.32);
-    }
-    .service-main { min-width: 0; }
-    .service-role {
-        font-size: 1.08rem;
-        font-weight: 700;
-        letter-spacing: 0.04em;
-        color: #ffffff;
-        line-height: 1.5;
-    }
-    .service-org {
-        font-size: 0.9rem;
-        color: rgba(255, 255, 255, 0.82);
-        letter-spacing: 0.02em;
-        margin-top: 0.2rem;
-        line-height: 1.5;
-    }
-    .service-time {
-        flex-shrink: 0;
-        font-size: 0.78rem;
-        letter-spacing: 0.12em;
-        color: #ffffff;
-        padding: 0.22rem 0.85rem;
-        border: 1px solid rgba(255, 255, 255, 0.45);
-        background: rgba(255, 255, 255, 0.14);
-        border-radius: 999px;
-        white-space: nowrap;
-    }
+    .activity-list { list-style: none; padding: 0; margin: 0; }
+    .activity-list li { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: baseline; padding: 19px 0; border-top: 1px solid var(--line); }
+    .activity-list li:last-child { border-bottom: 1px solid var(--line); }
+    .activity-list strong { font-weight: 600; }
+    .activity-list .role { color: var(--muted); }
+    .activity-list .status { color: var(--muted); font-size: 14px; }
 
-    /* ---------- 讲义列表 ---------- */
-    .lecture-list {
-        list-style: none;
-        padding: 0;
-        margin: 1.2rem 0 0;
-        display: grid;
-        gap: 0.9rem;
-    }
-    .lecture-list li {
-        background: #fff;
-        padding: 1.2rem 1.4rem;
-        border: 1px solid #e1e4e8;
-        border-left: 4px solid var(--nju);
-        border-radius: 10px;
-        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-        transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-    }
-    .lecture-list li:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 6px 18px rgba(111, 44, 145, 0.12);
-        border-color: #d9c7e6;
-        border-left-color: var(--nju-light);
-    }
-    .lecture-title {
-        font-weight: bold;
-        font-size: 1.05rem;
-        color: #24292e;
-        letter-spacing: 0.03em;
-    }
-    .lecture-desc {
-        color: var(--muted);
-        font-size: 0.92rem;
-        margin: 0.4rem 0 0;
-    }
-    .lecture-meta {
-        color: var(--faint);
-        font-size: 0.85rem;
-        margin-top: 0.6rem;
-    }
-    .lecture-meta a { border-bottom: 1px solid rgba(111, 44, 145, 0.25); }
-    .lecture-meta a:hover { text-decoration: none; border-bottom-color: var(--nju); }
+    footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 24px; }
+    footer a { color: var(--nju); }
 
-    /* ---------- 页脚 ---------- */
-    .footer {
-        margin-top: 4.5rem;
-        padding-top: 1.4rem;
-        border-top: 1px solid var(--line);
-        font-size: 0.85rem;
-        color: #888;
-        text-align: center;
-        line-height: 1.9;
+    @media (max-width: 760px) {
+      .wrap { width: min(calc(100% - 36px), var(--content)); }
+      .masthead-inner { align-items: flex-start; flex-direction: column; gap: 20px; padding-block: 24px; }
+      .monogram { width: 58px; height: 58px; font-size: 23px; }
+      .nav { justify-content: flex-start; gap: 4px 24px; }
+      .about-grid { grid-template-columns: 1fr; gap: 28px; }
+      section { padding-top: 42px; }
+      .news-list li { grid-template-columns: 1fr; gap: 2px; }
+      .research-list li { grid-template-columns: 1fr; gap: 7px; }
+      .note-heading { display: block; }
+      .note-version { display: block; margin-top: 4px; }
+      .footer-inner { flex-direction: column; gap: 4px; }
     }
-    .footer a { color: var(--nju); }
-
-    /* ---------- 响应式 ---------- */
-    @media (max-width: 480px) {
-        body { font-size: 16px; padding: 0 1.1rem 2.5rem; }
-        .profile h1 { font-size: 1.7rem; }
-        nav a { margin: 0 0.55rem; font-size: 0.9rem; }
-        .service-list li {
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 0.7rem;
-        }
-    }
-</style>
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <div class="identity">
+        <div class="monogram" aria-hidden="true">Ly</div>
+        <div>
+          <p class="name">LI YIXIAN<span>李奕贤</span></p>
+          <p class="motto">Mathematics, finance, and machine learning.</p>
+        </div>
+      </div>
+      <nav class="nav" aria-label="主导航">
+        <a href="#research">Research</a>
+        <a href="#notes">Notes</a>
+        <a href="#activity">Activity</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
 
-    <nav>
-        <a href="index.html" class="active">首页</a>
-        <a href="#notes">讲义与笔记</a>
-        <a href="about.html">关于</a>
-    </nav>
+  <main id="main" class="wrap">
+    <section id="about" aria-labelledby="about-title">
+      <h1 id="about-title" class="page-title">About Me</h1>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>我是李奕贤，南京大学金融工程专业本科生。我的兴趣主要落在数学、机器学习与金融市场的交界处，目前关注凸性理论、量化金融和机器学习。</p>
+          <p>这个页面用来存放我的学习讲义与笔记，也记录正在做的事。讲义是个人学习材料，难免有疏漏；如果你发现错误，欢迎通过邮件告诉我。</p>
+          <p class="english" lang="en">I am an undergraduate student in Financial Engineering at Nanjing University. I am interested in the structures shared by mathematics, machine learning, and financial markets.</p>
+        </div>
+        <dl class="details">
+          <div><dt>Affiliation</dt><dd>南京大学 · 金融工程</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:1715922208@qq.com">1715922208@qq.com</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/liyixian-lecture" target="_blank" rel="noopener">liyixian-lecture</a></dd></div>
+        </dl>
+      </div>
+    </section>
 
-    <header class="profile">
-        <h1>李奕贤</h1>
-        <p class="affiliation">南京大学 · 金融工程</p>
-        <p class="interests">研究兴趣:  凸性理论、量化金融、机器学习</p>
-        <p class="contact">
-            Email: <a href="mailto:1715922208@qq.com">1715922208@qq.com</a> ·
-            GitHub: <a href="https://github.com/liyixian-lecture" target="_blank" rel="noopener">liyixian-lecture</a>
-        </p>
-    </header>
+    <section id="news" aria-labelledby="news-title">
+      <h2 id="news-title" class="section-title">News</h2>
+      <ul class="news-list">
+        <li><time class="date" datetime="2026-09-21">2026.09.21</time><p>更新了《机器学习的数学基础》第 1—5 课时讲义，提供 <a href="机器学习的数学基础｜1-5课时.pdf" target="_blank" rel="noopener">PDF 版本</a>。</p></li>
+        <li><time class="date" datetime="2026-09-17">2026.09.17</time><p>整理了《机器学习的数学基础》<a href="lecture-v.04.pdf" target="_blank" rel="noopener">早期版本 v.04</a>，保留作对照。</p></li>
+      </ul>
+    </section>
 
-    <main>
-        <section id="service">
-            <h2>学生工作与社团</h2>
-            <ul class="service-list">
-                <li>
-                    <div class="service-main">
-                        <div class="service-role">副会长</div>
-                        <div class="service-org">南京大学经济学协会（NEA）</div>
-                    </div>
-                    <span class="service-time">现任</span>
-                </li>
-                <li>
-                    <div class="service-main">
-                        <div class="service-role">副社长</div>
-                        <div class="service-org">南京大学国学社</div>
-                    </div>
-                    <span class="service-time">现任</span>
-                </li>
-            </ul>
-        </section>
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title" class="section-title">Research Interests</h2>
+      <p class="research-intro">目前以学习和探索为主。以下是我持续关注的方向，而非已经完成的研究成果清单。</p>
+      <ul class="research-list">
+        <li><h3>凸性理论</h3><p>关注凸集、凸函数及其在优化问题中的作用。</p></li>
+        <li><h3>机器学习</h3><p>关注模型背后的数学基础，以及机器学习方法在金融数据中的适用边界。</p></li>
+        <li><h3>量化金融</h3><p>关注金融市场的数量化描述，以及统计与计算方法在其中的应用。</p></li>
+      </ul>
+    </section>
 
-        <section id="notes">
-            <h2>讲义与笔记</h2>
-            <ul class="lecture-list">
-                <li>
-                    <div class="lecture-title">v.05-9-21</div>
-                    <div class="lecture-desc">机器学习的数学基础｜1-5课时</div>
-                    <div class="lecture-meta">
-                        最后更新： 9.21.26
-                        <a href="机器学习的数学基础｜1-5课时.pdf" target="_blank" rel="noopener">下载 PDF</a>
-                    </div>
-                </li>
-            </ul>
-        </section>
-    </main>
+    <section id="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title" class="section-title">Lecture Notes</h2>
+      <ul class="notes-list">
+        <li>
+          <div class="note-heading"><h3>机器学习的数学基础｜第 1—5 课时</h3><span class="note-version">v.05 · 2026.09.21</span></div>
+          <p class="note-description">依照课程课时整理的个人笔记，补充部分定理证明、思路推导与背景说明。</p>
+          <a class="text-link" href="机器学习的数学基础｜1-5课时.pdf" target="_blank" rel="noopener">阅读或下载 PDF</a>
+        </li>
+        <li>
+          <div class="note-heading"><h3>机器学习的数学基础｜早期版本</h3><span class="note-version">v.04 · 2026.09.17</span></div>
+          <p class="note-description">此前保留的版本，内容与排版均未同步到最新讲义。</p>
+          <a class="text-link" href="lecture-v.04.pdf" target="_blank" rel="noopener">阅读或下载 PDF</a>
+        </li>
+      </ul>
+    </section>
 
-    <footer class="footer">
-        © 2026 李奕贤 · 南京大学<br>
-        采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 许可协议。<br>
-    </footer>
+    <section id="activity" aria-labelledby="activity-title">
+      <h2 id="activity-title" class="section-title">Academic &amp; Campus Activity</h2>
+      <ul class="activity-list">
+        <li><div><strong>南京大学经济学协会（NEA）</strong> · <span class="role">副会长</span></div><span class="status">现任</span></li>
+        <li><div><strong>南京大学国学社</strong> · <span class="role">副社长</span></div><span class="status">现任</span></li>
+      </ul>
+    </section>
+  </main>
 
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© 2026 李奕贤 · 南京大学</span>
+      <span>除另有说明外，讲义采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 许可。</span>
+    </div>
+  </footer>
 </body>
 </html>
