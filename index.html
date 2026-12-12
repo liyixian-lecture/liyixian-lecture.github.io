@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="李奕贤的个人主页：南京大学金融工程，关注凸性理论、量化金融与机器学习。">
+  <meta name="description" content="李奕贤的个人主页：极值理论与统计建模、数学哲学与数理逻辑、量化金融，以及阅读与写作。">
   <meta name="theme-color" content="#777364">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23777364'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia' font-style='italic' font-size='30' fill='%23f8f7f1'%3ELy%3C/text%3E%3C/svg%3E">
   <title>李奕贤 · LI YIXIAN</title>
@@ -85,18 +85,20 @@
     .details dd { margin: 0; }
     .details a { color: var(--nju); overflow-wrap: anywhere; }
 
-    .news-list { list-style: none; margin: 0; padding: 0; }
-    .news-list li { display: grid; grid-template-columns: 120px 1fr; gap: 24px; padding: 16px 0; border-top: 1px solid var(--line); }
-    .news-list li:last-child { border-bottom: 1px solid var(--line); }
-    .date { color: var(--muted); font-size: 15px; white-space: nowrap; }
-    .news-list p { margin: 0; }
-    .news-list a { color: var(--nju); }
-
     .research-intro { max-width: 760px; margin: 0 0 28px; }
     .research-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--ink); }
-    .research-list li { display: grid; grid-template-columns: 220px 1fr; gap: 32px; padding: 24px 0; border-bottom: 1px solid var(--line); }
-    .research-list h3 { margin: 0; font-size: 21px; font-weight: 600; }
-    .research-list p { margin: 0; color: var(--muted); }
+    .research-list li { display: grid; grid-template-columns: minmax(230px, .85fr) minmax(0, 1.4fr); gap: 48px; padding: 30px 0; border-bottom: 1px solid var(--line); }
+    .topic-en { margin: 0 0 8px; color: var(--muted); font-family: Arial, sans-serif; font-size: 12px; line-height: 1.5; letter-spacing: .1em; text-transform: uppercase; }
+    .research-list h3 { margin: 0; font-size: 23px; font-weight: 600; line-height: 1.45; }
+    .research-list p { margin: 0; }
+    .research-list .topic-detail { margin-top: 9px; color: var(--muted); font-size: 15px; }
+
+    .writing-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(230px, 1fr); gap: 72px; padding-top: 27px; border-top: 1px solid var(--ink); }
+    .writing-copy p { margin: 0 0 18px; }
+    .reading-list { margin: 0; padding: 0; list-style: none; }
+    .reading-list li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .reading-list li:first-child { padding-top: 0; }
+    .reading-list span { display: block; color: var(--muted); font-size: 14px; }
 
     .notes-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--ink); }
     .notes-list li { padding: 25px 0; border-bottom: 1px solid var(--line); }
@@ -125,8 +127,8 @@
       .nav { justify-content: flex-start; gap: 4px 24px; }
       .about-grid { grid-template-columns: 1fr; gap: 28px; }
       section { padding-top: 42px; }
-      .news-list li { grid-template-columns: 1fr; gap: 2px; }
-      .research-list li { grid-template-columns: 1fr; gap: 7px; }
+      .research-list li { grid-template-columns: 1fr; gap: 12px; }
+      .writing-grid { grid-template-columns: 1fr; gap: 30px; }
       .note-heading { display: block; }
       .note-version { display: block; margin-top: 4px; }
       .footer-inner { flex-direction: column; gap: 4px; }
@@ -142,13 +144,13 @@
         <div class="monogram" aria-hidden="true">Ly</div>
         <div>
           <p class="name">LI YIXIAN<span>李奕贤</span></p>
-          <p class="motto">Mathematics, finance, and machine learning.</p>
+          <p class="motto">Extremes, structures, and narratives.</p>
         </div>
       </div>
       <nav class="nav" aria-label="主导航">
         <a href="#research">Research</a>
+        <a href="#writing">Writing</a>
         <a href="#notes">Notes</a>
-        <a href="#activity">Activity</a>
         <a href="#about">About</a>
       </nav>
     </div>
@@ -159,34 +161,50 @@
       <h1 id="about-title" class="page-title">About Me</h1>
       <div class="about-grid">
         <div class="about-copy">
-          <p>我是李奕贤，南京大学金融工程专业本科生。我的兴趣主要落在数学、机器学习与金融市场的交界处，目前关注凸性理论、量化金融和机器学习。</p>
-          <p>这个页面用来存放我的学习讲义与笔记，也记录正在做的事。讲义是个人学习材料，难免有疏漏；如果你发现错误，欢迎通过邮件告诉我。</p>
-          <p class="english" lang="en">I am an undergraduate student in Financial Engineering at Nanjing University. I am interested in the structures shared by mathematics, machine learning, and financial markets.</p>
+          <p>我是李奕贤，南京大学金融工程专业本科生。我的主要兴趣是极值理论与统计建模，尤其是如何理解、估计并解释极端事件的风险；另一条持续的兴趣线是数学哲学与数理逻辑。</p>
+          <p>金融市场为这些问题提供了具体的应用场景，而文学与写作则是我长期保留的另一套观察方式。这里主要整理研究兴趣、阅读方向和个人讲义。</p>
+          <p class="english" lang="en">I am an undergraduate student in Financial Engineering at Nanjing University. My interests centre on extreme value theory, statistical modelling, and the philosophy and logic of mathematics.</p>
         </div>
         <dl class="details">
           <div><dt>Affiliation</dt><dd>南京大学 · 金融工程</dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:1715922208@qq.com">1715922208@qq.com</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:LiYixian2027@outlook.com">LiYixian2027@outlook.com</a></dd></div>
           <div><dt>GitHub</dt><dd><a href="https://github.com/liyixian-lecture" target="_blank" rel="noopener">liyixian-lecture</a></dd></div>
         </dl>
       </div>
     </section>
 
-    <section id="news" aria-labelledby="news-title">
-      <h2 id="news-title" class="section-title">News</h2>
-      <ul class="news-list">
-        <li><time class="date" datetime="2026-09-21">2026.09.21</time><p>更新了《机器学习的数学基础》第 1—5 课时讲义，提供 <a href="机器学习的数学基础｜1-5课时.pdf" target="_blank" rel="noopener">PDF 版本</a>。</p></li>
-        <li><time class="date" datetime="2026-09-17">2026.09.17</time><p>整理了《机器学习的数学基础》<a href="lecture-v.04.pdf" target="_blank" rel="noopener">早期版本 v.04</a>，保留作对照。</p></li>
+    <section id="research" aria-labelledby="research-title">
+      <h2 id="research-title" class="section-title">Research Interests</h2>
+      <p class="research-intro">两条主要兴趣线分别指向极端事件的统计刻画，以及数学对象与结构的哲学基础；量化金融连接其中的方法与现实问题。</p>
+      <ul class="research-list">
+        <li>
+          <div><p class="topic-en">Extreme Value Theory &amp; Statistical Modelling</p><h3>极值理论与统计建模</h3></div>
+          <div><p>关注 POT 方法下的 GPD 尾部估计、高分位数与风险度量（VaR、ES），及其在赔付数据与极端金融风险中的应用。</p><p class="topic-detail">核心问题：如何在有限的极端样本中，对尾部风险作出可解释的统计推断。</p></div>
+        </li>
+        <li>
+          <div><p class="topic-en">Philosophy of Mathematics &amp; Mathematical Logic</p><h3>数学哲学与数理逻辑</h3></div>
+          <div><p>关注数学基础中的结构主义与自指。目前以 Lawvere 对角线定理为工具，考察 ante rem 结构主义在处理封闭性时的局限。</p><p class="topic-detail">当前处于文献研读与论证积累阶段。</p></div>
+        </li>
+        <li>
+          <div><p class="topic-en">Quantitative Finance &amp; Statistics</p><h3>量化金融与统计</h3></div>
+          <div><p>关注因子模型与回测方法论，倾向于用统计方法建模和分析极端市场行情。</p><p class="topic-detail">金融工程的专业训练在这里与尾部风险研究相接。</p></div>
+        </li>
       </ul>
     </section>
 
-    <section id="research" aria-labelledby="research-title">
-      <h2 id="research-title" class="section-title">Research Interests</h2>
-      <p class="research-intro">目前以学习和探索为主。以下是我持续关注的方向，而非已经完成的研究成果清单。</p>
-      <ul class="research-list">
-        <li><h3>凸性理论</h3><p>关注凸集、凸函数及其在优化问题中的作用。</p></li>
-        <li><h3>机器学习</h3><p>关注模型背后的数学基础，以及机器学习方法在金融数据中的适用边界。</p></li>
-        <li><h3>量化金融</h3><p>关注金融市场的数量化描述，以及统计与计算方法在其中的应用。</p></li>
-      </ul>
+    <section id="writing" aria-labelledby="writing-title">
+      <h2 id="writing-title" class="section-title">Reading &amp; Writing</h2>
+      <div class="writing-grid">
+        <div class="writing-copy">
+          <p>文学不是研究之外的装饰，而是另一种长期训练：注意经验如何被组织成叙述，语言如何保留复杂事物中无法被轻易归约的部分。</p>
+          <p>阅读重心是拉丁美洲文学，长期写作书评、时评与诗词，偏好简洁、直接的表达。</p>
+        </div>
+        <ul class="reading-list" aria-label="代表阅读作者">
+          <li>加夫列尔·加西亚·马尔克斯<span>Gabriel García Márquez</span></li>
+          <li>何塞·多诺索<span>José Donoso</span></li>
+          <li>胡安·鲁尔福<span>Juan Rulfo</span></li>
+        </ul>
+      </div>
     </section>
 
     <section id="notes" aria-labelledby="notes-title">
