@@ -41,6 +41,7 @@ All navigation uses ordinary HTML links so that it works on GitHub Pages without
 - Migrated the original single-page homepage to five linked HTML pages.
 - Increased body, section, metadata, and mobile typography sizes for readability.
 - Added the completed NFIP POT–GPD course paper to the Research page, with the PDF and its `gpd_output.zip` data, figures, and audit-output supplement.
+- Added the set-theory textbook and logic-summer-school primer to Lecture Notes with English-first titles and descriptions.
 - Refined the shared masthead to match the reference academic typography and removed all page-heading artwork; only the darkened masthead image remains.
 - Moved Reading & Writing to a separate page at the end of the navigation.
 - Retained both versions of the machine-learning lecture notes with bilingual descriptions.
