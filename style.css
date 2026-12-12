@@ -44,11 +44,14 @@ a:focus-visible { outline: 3px solid #d3a14d; outline-offset: 5px; }
   color: var(--masthead-ink);
   background-color: #7b7564;
   background-image:
-    linear-gradient(90deg, rgba(123,117,100,1) 0%, rgba(123,117,100,.96) 34%, rgba(123,117,100,.38) 68%, rgba(70,64,49,.18) 100%),
-    url("assets/99AC843359C124AD39.jpg");
+    linear-gradient(135deg, rgba(70,64,49,.68) 0%, rgba(105,95,69,.5) 50%, rgba(70,64,49,.62) 100%),
+    url("assets/99CAC03359C124AC02.jpg"),
+    url("assets/The Blind in the Ditch.jpg"),
+    url("assets/99AC843359C124AD39.jpg"),
+    url("assets/99EE743359C124AB1C.jpg");
   background-repeat: no-repeat;
-  background-position: center, right center;
-  background-size: cover, auto 150%;
+  background-position: center, left 45%, 33.333% 45%, 66.666% 45%, right 45%;
+  background-size: cover, 25% auto, 25% auto, 25% auto, 25% auto;
 }
 .masthead-inner {
   width: 100%;
@@ -162,7 +165,10 @@ footer a { color: var(--nju); }
   body { font-size: 17px; }
   .wrap { width: min(calc(100% - 36px), var(--content)); }
   .masthead-inner { padding: 30px; }
-  .masthead { background-size: cover, auto 100%; }
+  .masthead {
+    background-position: center, left top, right top, left bottom, right bottom;
+    background-size: cover, 50% auto, 50% auto, 50% auto, 50% auto;
+  }
   .monogram { width: 64px; height: 64px; font-size: 18px; }
   .name { font-size: 18px; letter-spacing: normal; }
   .name span { margin-left: .3em; padding-left: 0; font-size: inherit; }
