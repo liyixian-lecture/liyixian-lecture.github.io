@@ -34,20 +34,29 @@ a:focus-visible { outline: 3px solid #d3a14d; outline-offset: 5px; }
 
 .masthead { background: var(--masthead); color: var(--masthead-ink); }
 .masthead-inner {
-  min-height: 152px; display: flex; align-items: center;
-  justify-content: space-between; gap: 40px; padding-block: 28px;
+  min-height: 136px; display: flex; align-items: center;
+  justify-content: space-between; gap: 40px; padding-block: 24px;
 }
-.identity { display: flex; align-items: center; gap: 18px; color: var(--masthead-ink); text-decoration: none; }
+.identity { display: flex; align-items: center; gap: 16px; color: var(--masthead-ink); text-decoration: none; }
 .identity:hover { color: var(--masthead-ink); }
 .monogram {
-  width: 72px; height: 72px; flex: 0 0 auto; display: grid; place-items: center;
+  width: 66px; height: 66px; flex: 0 0 auto; display: grid; place-items: center;
   border: 1px solid rgba(248,247,241,.58); border-radius: 50%;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 27px; font-style: italic; letter-spacing: -.08em;
 }
-.name { margin: 0; font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 21px; line-height: 1.3; letter-spacing: .035em; }
-.name span { margin-left: 8px; font-weight: 400; }
-.motto { margin: 7px 0 0; font-size: 16px; font-style: italic; opacity: .9; }
+.portrait-mark { object-fit: cover; background: #c8c6b9; }
+.name {
+  margin: 0; display: flex; align-items: center;
+  font-family: Georgia, "Times New Roman", "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  font-size: 22px; line-height: 1.3; letter-spacing: .13em;
+}
+.name span {
+  margin-left: 14px; padding-left: 14px; border-left: 1px solid rgba(248,247,241,.38);
+  font-family: "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  font-size: 14px; font-weight: 400; letter-spacing: .2em;
+}
+.motto { margin: 7px 0 0; font-size: 14px; font-style: italic; letter-spacing: .035em; opacity: .88; }
 .nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 27px; }
 .nav a {
   min-height: 44px; display: inline-flex; align-items: center;
@@ -58,8 +67,8 @@ a:focus-visible { outline: 3px solid #d3a14d; outline-offset: 5px; }
 .nav a:hover, .nav a[aria-current="page"] { border-bottom-color: currentColor; color: #fff; }
 
 main { padding-bottom: 80px; }
-.page-heading { padding: 54px 0 38px; }
-.artwork-heading { position: relative; isolation: isolate; min-height: 230px; }
+.page-heading { padding: 42px 0 32px; }
+.artwork-heading { position: relative; isolation: isolate; }
 .artwork-heading > * { position: relative; z-index: 1; }
 .artwork-heading::after {
   content: ""; position: absolute; z-index: 0; inset: 0 0 0 auto;
@@ -146,12 +155,12 @@ footer a { color: var(--nju); }
   body { font-size: 17px; }
   .wrap { width: min(calc(100% - 36px), var(--content)); }
   .masthead-inner { padding-block: 24px; }
-  .monogram { width: 58px; height: 58px; font-size: 23px; }
-  .name { font-size: 20px; }
-  .motto { font-size: 15px; }
+  .monogram { width: 56px; height: 56px; font-size: 23px; }
+  .name { font-size: 20px; letter-spacing: .1em; }
+  .name span { margin-left: 10px; padding-left: 10px; font-size: 12px; }
+  .motto { font-size: 13px; }
   .nav { gap: 3px 22px; }
-  .page-heading { padding: 42px 0 30px; }
-  .artwork-heading { min-height: 200px; }
+  .page-heading { padding: 34px 0 28px; }
   .artwork-heading::after { width: 78%; opacity: .12; background-position: right 38%; }
   .artwork-research::after { width: 58%; opacity: .09; }
   .page-intro { font-size: 18px; }
