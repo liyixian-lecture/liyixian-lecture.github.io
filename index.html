@@ -5,239 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="李奕贤的个人主页：极值理论与统计建模、数学哲学与数理逻辑、量化金融，以及阅读与写作。">
   <meta name="theme-color" content="#777364">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23777364'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia' font-style='italic' font-size='30' fill='%23f8f7f1'%3ELy%3C/text%3E%3C/svg%3E">
-  <title>李奕贤 · LI YIXIAN</title>
-  <style>
-    :root {
-      --paper: #fdfdfb;
-      --ink: #292a27;
-      --muted: #686a63;
-      --line: #dedfd8;
-      --masthead: #777364;
-      --masthead-ink: #f8f7f1;
-      --section: #b98532;
-      --nju: #642580;
-      --nju-dark: #46175b;
-      --content: 1120px;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 32px; }
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--paper);
-      font-family: "Times New Roman", "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", SimSun, serif;
-      font-size: 17px;
-      line-height: 1.75;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
-    a:hover { color: var(--nju); }
-    a:focus-visible { outline: 3px solid #d3a14d; outline-offset: 5px; }
-    .skip-link {
-      position: fixed; left: 16px; top: 12px; z-index: 10;
-      transform: translateY(-180%); padding: 8px 14px;
-      background: var(--paper); color: var(--ink);
-    }
-    .skip-link:focus { transform: translateY(0); }
-    .wrap { width: min(calc(100% - 64px), var(--content)); margin-inline: auto; }
-
-    .masthead { background: var(--masthead); color: var(--masthead-ink); }
-    .masthead-inner {
-      min-height: 152px; display: flex; align-items: center;
-      justify-content: space-between; gap: 40px; padding-block: 28px;
-    }
-    .identity { display: flex; align-items: center; gap: 18px; }
-    .monogram {
-      width: 72px; height: 72px; display: grid; place-items: center;
-      border: 1px solid rgba(248,247,241,.58); border-radius: 50%;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 27px; font-style: italic; letter-spacing: -.08em;
-    }
-    .name { margin: 0; font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 20px; line-height: 1.3; letter-spacing: .035em; }
-    .name span { margin-left: 8px; font-weight: 400; }
-    .motto { margin: 7px 0 0; font-size: 15px; font-style: italic; opacity: .88; }
-    .nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 34px; }
-    .nav a {
-      min-height: 44px; display: inline-flex; align-items: center;
-      color: var(--masthead-ink); text-decoration: none;
-      font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
-      font-size: 16px; border-bottom: 1px solid transparent;
-    }
-    .nav a:hover, .nav a[aria-current="true"] { border-bottom-color: currentColor; color: #fff; }
-
-    main { padding-bottom: 72px; }
-    section { padding-top: 54px; }
-    .page-title, .section-title {
-      font-family: Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
-      font-weight: 500; letter-spacing: -.025em;
-    }
-    .page-title { margin: 0 0 32px; font-size: clamp(46px, 6vw, 76px); line-height: 1.1; }
-    .section-title { margin: 0 0 24px; color: var(--section); font-size: clamp(28px, 3.3vw, 42px); line-height: 1.2; }
-    .about-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: 80px; align-items: start; }
-    .about-copy { max-width: 720px; }
-    .about-copy p { margin: 0 0 20px; }
-    .about-copy .english { color: var(--muted); font-size: 16px; line-height: 1.7; }
-    .details { margin: 5px 0 0; font-size: 15px; }
-    .details div { padding: 13px 0; border-top: 1px solid var(--line); }
-    .details dt { margin-bottom: 3px; color: var(--muted); font-family: Arial, "PingFang SC", sans-serif; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
-    .details dd { margin: 0; }
-    .details a { color: var(--nju); overflow-wrap: anywhere; }
-
-    .research-intro { max-width: 760px; margin: 0 0 28px; }
-    .research-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--ink); }
-    .research-list li { display: grid; grid-template-columns: minmax(230px, .85fr) minmax(0, 1.4fr); gap: 48px; padding: 30px 0; border-bottom: 1px solid var(--line); }
-    .topic-en { margin: 0 0 8px; color: var(--muted); font-family: Arial, sans-serif; font-size: 12px; line-height: 1.5; letter-spacing: .1em; text-transform: uppercase; }
-    .research-list h3 { margin: 0; font-size: 23px; font-weight: 600; line-height: 1.45; }
-    .research-list p { margin: 0; }
-    .research-list .topic-detail { margin-top: 9px; color: var(--muted); font-size: 15px; }
-
-    .writing-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(230px, 1fr); gap: 72px; padding-top: 27px; border-top: 1px solid var(--ink); }
-    .writing-copy p { margin: 0 0 18px; }
-    .reading-list { margin: 0; padding: 0; list-style: none; }
-    .reading-list li { padding: 10px 0; border-bottom: 1px solid var(--line); }
-    .reading-list li:first-child { padding-top: 0; }
-    .reading-list span { display: block; color: var(--muted); font-size: 14px; }
-
-    .notes-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--ink); }
-    .notes-list li { padding: 25px 0; border-bottom: 1px solid var(--line); }
-    .note-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; }
-    .note-heading h3 { margin: 0; font-size: 21px; font-weight: 600; }
-    .note-version { color: var(--muted); font-size: 14px; white-space: nowrap; }
-    .note-description { margin: 7px 0 10px; color: var(--muted); max-width: 760px; }
-    .note-english { display: block; margin-top: 5px; }
-    .text-link { color: var(--nju); font-size: 15px; }
-    .text-link::after { content: "  ↗"; font-family: Arial, sans-serif; }
-
-    .activity-list { list-style: none; padding: 0; margin: 0; }
-    .activity-list li { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: baseline; padding: 19px 0; border-top: 1px solid var(--line); }
-    .activity-list li:last-child { border-bottom: 1px solid var(--line); }
-    .activity-list strong { font-weight: 600; }
-    .activity-list .role { color: var(--muted); }
-    .activity-list .status { color: var(--muted); font-size: 14px; }
-
-    footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
-    .footer-inner { display: flex; justify-content: space-between; gap: 24px; }
-    footer a { color: var(--nju); }
-
-    @media (max-width: 760px) {
-      .wrap { width: min(calc(100% - 36px), var(--content)); }
-      .masthead-inner { align-items: flex-start; flex-direction: column; gap: 20px; padding-block: 24px; }
-      .monogram { width: 58px; height: 58px; font-size: 23px; }
-      .nav { justify-content: flex-start; gap: 4px 24px; }
-      .about-grid { grid-template-columns: 1fr; gap: 28px; }
-      section { padding-top: 42px; }
-      .research-list li { grid-template-columns: 1fr; gap: 12px; }
-      .writing-grid { grid-template-columns: 1fr; gap: 30px; }
-      .note-heading { display: block; }
-      .note-version { display: block; margin-top: 4px; }
-      .footer-inner { flex-direction: column; gap: 4px; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <title>About · Li Yixian</title>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
-  <header class="masthead">
-    <div class="wrap masthead-inner">
-      <div class="identity">
-        <div class="monogram" aria-hidden="true">Ly</div>
-        <div>
-          <p class="name">LI YIXIAN<span>李奕贤</span></p>
-          <p class="motto">Extremes, structures, and narratives.</p>
-        </div>
-      </div>
-      <nav class="nav" aria-label="主导航">
-        <a href="#research">Research</a>
-        <a href="#writing">Writing</a>
-        <a href="#notes">Notes</a>
-        <a href="#about">About</a>
-      </nav>
-    </div>
-  </header>
-
+  <header class="masthead"><div class="wrap masthead-inner">
+    <a class="identity" href="index.html" aria-label="Li Yixian, home">
+      <div class="monogram" aria-hidden="true">Ly</div>
+      <div><p class="name">LI YIXIAN<span>李奕贤</span></p><p class="motto">Extremes, structures, and narratives.</p></div>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="research.html">Research</a><a href="notes.html">Notes</a><a href="activity.html">Activity</a><a href="reading.html">Reading &amp; Writing</a><a href="index.html" aria-current="page">About</a>
+    </nav>
+  </div></header>
   <main id="main" class="wrap">
-    <section id="about" aria-labelledby="about-title">
-      <h1 id="about-title" class="page-title">About Me</h1>
-      <div class="about-grid">
-        <div class="about-copy">
-          <p>我是李奕贤，南京大学金融工程专业本科生。我的主要兴趣是极值理论与统计建模，尤其是如何理解、估计并解释极端事件的风险；另一条持续的兴趣线是数学哲学与数理逻辑。</p>
-          <p>金融市场为这些问题提供了具体的应用场景，而文学与写作则是我长期保留的另一套观察方式。这里主要整理研究兴趣、阅读方向和个人讲义。</p>
-          <p class="english" lang="en">I am an undergraduate student in Financial Engineering at Nanjing University. My interests centre on extreme value theory, statistical modelling, and the philosophy and logic of mathematics.</p>
-        </div>
-        <dl class="details">
-          <div><dt>Affiliation</dt><dd>南京大学 · 金融工程</dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:LiYixian2027@outlook.com">LiYixian2027@outlook.com</a></dd></div>
-          <div><dt>GitHub</dt><dd><a href="https://github.com/liyixian-lecture" target="_blank" rel="noopener">liyixian-lecture</a></dd></div>
-        </dl>
+    <section class="page-heading"><h1 class="page-title">About Me</h1></section>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p>我是李奕贤，南京大学商学院金融工程专业本科生。我的主要兴趣是极值理论与统计建模，尤其是如何理解、估计并解释极端事件的风险；另一条持续的兴趣线是数学哲学与数理逻辑。</p>
+        <p>金融市场为这些问题提供了具体的应用场景，而文学与写作则是我长期保留的另一套观察方式。这里主要整理研究兴趣、课程论文、个人讲义与阅读方向。</p>
+        <p class="english" lang="en">I am an undergraduate student in Financial Engineering at the School of Business, Nanjing University. My interests centre on extreme value theory, statistical modelling, and the philosophy and logic of mathematics.</p>
       </div>
-    </section>
-
-    <section id="research" aria-labelledby="research-title">
-      <h2 id="research-title" class="section-title">Research Interests</h2>
-      <p class="research-intro">Two primary interests concern the statistical characterisation of extreme events and the philosophical foundations of mathematical objects and structures. Quantitative finance connects these methods with concrete problems.</p>
-      <ul class="research-list">
-        <li>
-          <div><h3>Extreme Value Theory &amp;<br>Statistical Modelling</h3></div>
-          <div><p>Research on peaks-over-threshold (POT) methods, generalised Pareto distribution (GPD) tail estimation, high quantiles, and risk measures such as Value at Risk (VaR) and Expected Shortfall (ES), with applications to insurance claims and extreme financial risk.</p><p class="topic-detail">Central question: how to draw interpretable statistical inferences about tail risk from a limited number of extreme observations.</p></div>
-        </li>
-        <li>
-          <div><h3>Philosophy of Mathematics &amp;<br>Mathematical Logic</h3></div>
-          <div><p>Structuralism and self-reference in the foundations of mathematics. Current work uses Lawvere’s diagonal theorem to examine the limitations of ante rem structuralism in accommodating closure.</p><p class="topic-detail">At present, this work consists of close reading and the development of arguments.</p></div>
-        </li>
-        <li>
-          <div><h3>Quantitative Finance &amp;<br>Statistics</h3></div>
-          <div><p>Factor models and backtesting methodology, with a particular interest in statistical approaches to modelling and analysing extreme market conditions.</p><p class="topic-detail">This is where my training in financial engineering meets the study of tail risk.</p></div>
-        </li>
-      </ul>
-    </section>
-
-    <section id="writing" aria-labelledby="writing-title">
-      <h2 id="writing-title" class="section-title">Reading &amp; Writing</h2>
-      <div class="writing-grid">
-        <div class="writing-copy">
-          <p>Literature is a sustained practice rather than an ornament to research: a way of attending to how experience is organised into narrative, and how language preserves what resists easy reduction.</p>
-          <p>My reading centres on Latin American literature. I write book reviews, essays on current affairs, and poetry, with a preference for concise and direct prose.</p>
-        </div>
-        <ul class="reading-list" aria-label="Selected authors">
-          <li>Gabriel García Márquez</li>
-          <li>José Donoso</li>
-          <li>Juan Rulfo</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="notes" aria-labelledby="notes-title">
-      <h2 id="notes-title" class="section-title">Lecture Notes</h2>
-      <ul class="notes-list">
-        <li>
-          <div class="note-heading"><h3>Mathematical Foundations of Machine Learning | Sessions 1–5</h3><span class="note-version">v.05 · 21 September 2026</span></div>
-          <p class="note-description">依照课程课时整理的个人笔记，补充部分定理证明、思路推导与背景说明。<span class="note-english" lang="en">Personal notes organised by course session, with additional proofs, derivations, and background material.</span></p>
-          <a class="text-link" href="机器学习的数学基础｜1-5课时.pdf" target="_blank" rel="noopener">Read or download PDF</a>
-        </li>
-        <li>
-          <div class="note-heading"><h3>Mathematical Foundations of Machine Learning | Earlier Version</h3><span class="note-version">v.04 · 17 September 2026</span></div>
-          <p class="note-description">此前保留的版本，内容与排版均未同步到最新讲义。<span class="note-english" lang="en">An archived version whose content and formatting have not been updated to match the latest notes.</span></p>
-          <a class="text-link" href="lecture-v.04.pdf" target="_blank" rel="noopener">Read or download PDF</a>
-        </li>
-      </ul>
-    </section>
-
-    <section id="activity" aria-labelledby="activity-title">
-      <h2 id="activity-title" class="section-title">Campus Activity</h2>
-      <ul class="activity-list">
-        <li><div><strong>Nanjing University Economics Association (NEA)</strong> · <span class="role">Vice President</span></div><span class="status">Current</span></li>
-        <li><div><strong>Nanjing University Chinese Classics Society</strong> · <span class="role">Vice President</span></div><span class="status">Current</span></li>
-      </ul>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap footer-inner">
-      <span>© 2026 Li Yixian · Nanjing University</span>
-      <span>Unless otherwise stated, lecture notes are licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>.</span>
+      <dl class="details">
+        <div><dt>Affiliation</dt><dd>南京大学商学院 · 金融工程</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:LiYixian2027@outlook.com">LiYixian2027@outlook.com</a></dd></div>
+        <div><dt>GitHub</dt><dd><a href="https://github.com/liyixian-lecture" target="_blank" rel="noopener">liyixian-lecture</a></dd></div>
+      </dl>
     </div>
-  </footer>
+    <nav class="home-links" aria-label="Explore this site">
+      <a href="research.html"><strong>Research</strong><span>Extreme value theory, mathematical logic, and quantitative finance</span><span class="arrow">→</span></a>
+      <a href="notes.html"><strong>Lecture Notes</strong><span>Personal notes on the mathematical foundations of machine learning</span><span class="arrow">→</span></a>
+      <a href="reading.html"><strong>Reading &amp; Writing</strong><span>Latin American literature, reviews, essays, and poetry</span><span class="arrow">→</span></a>
+    </nav>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 Li Yixian · Nanjing University</span><span>School of Business · Financial Engineering</span></div></footer>
 </body>
 </html>
