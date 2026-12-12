@@ -10,6 +10,7 @@ Static personal homepage for GitHub Pages. No build step or external dependency 
 - `activity.html` — Student organisations and campus service.
 - `reading.html` — Reading interests and writing practice; intentionally last in the navigation.
 - `style.css` — Shared typography, layout, navigation, responsive rules, and focus states.
+- `assets/` — Optimised decorative artwork backgrounds. The About page uses *The Blind in the Ditch*; Research uses the Gadarene demoniacs engraving.
 
 All navigation uses ordinary HTML links so that it works on GitHub Pages without routing configuration or JavaScript.
 
@@ -28,7 +29,8 @@ All navigation uses ordinary HTML links so that it works on GitHub Pages without
 
 - Understated academic and editorial presentation rather than a dashboard, card grid, or promotional landing page.
 - Off-white background, muted olive masthead, restrained gold section headings, and Nanjing University purple for links.
-- No gradients, decorative cards, floating effects, or generic placeholders.
+- No decorative colour gradients, cards, floating effects, or generic placeholders.
+- Christian and Western esoteric art may appear only as restrained decorative context, never as the dominant content. Keep the two current images low-contrast, partially faded, behind page headings, and outside the reading measure. Do not add artwork to every page.
 - Body text should remain comfortable to read: 18 px on desktop and 17 px on mobile, with generous line height and bounded line lengths.
 - Preserve keyboard focus states, working navigation, mobile layouts, and reduced-motion support.
 - Update every page when changing shared navigation, contact details, affiliation, or footer text.
@@ -40,7 +42,8 @@ All navigation uses ordinary HTML links so that it works on GitHub Pages without
 - Added the completed NFIP POT–GPD course paper to the Research page.
 - Moved Reading & Writing to a separate page at the end of the navigation.
 - Retained both versions of the machine-learning lecture notes with bilingual descriptions.
-- Verified all five pages at desktop and 375 px mobile widths, including navigation and local file links.
+- Added two user-supplied artworks as subtle, responsive heading backgrounds on About and Research; the other pages remain text-only.
+- Verified the shared desktop and mobile layout before the multi-page release.
 
 ## Maintenance checklist
 
