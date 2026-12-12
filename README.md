@@ -1,6 +1,6 @@
 # Li Yixian — Personal Homepage
 
-Static personal homepage for GitHub Pages. No build step or external dependency is required.
+Static personal homepage for GitHub Pages. No build step is required. The shared masthead loads the Overpass webfont used by the reference academic homepage, with local sans-serif fallbacks.
 
 ## Site structure
 
@@ -11,7 +11,7 @@ Static personal homepage for GitHub Pages. No build step or external dependency 
 - `reading.html` — Reading interests and writing practice; intentionally last in the navigation.
 - `style.css` — Shared typography, layout, navigation, responsive rules, and focus states.
 - `avatar.svg` — Square personal mark: a muted olive-tree detail from James Tissot's *The Blind in the Ditch*, also used as the favicon. It is an artwork detail, not a representation of Li Yixian's physical appearance.
-- `assets/` — User-supplied artwork used by the live site. The masthead uses the panoramic landscape `99AC843359C124AD39.jpg`; About uses *The Blind in the Ditch* and Research uses `加达拉群鬼.jpg`.
+- `assets/` — User-supplied artwork. The shared masthead uses only `99AC843359C124AD39.jpg`, darkened with an olive-grey overlay.
 
 All navigation uses ordinary HTML links so that it works on GitHub Pages without routing configuration or JavaScript.
 
@@ -29,9 +29,9 @@ All navigation uses ordinary HTML links so that it works on GitHub Pages without
 ## Design preferences
 
 - Understated academic and editorial presentation rather than a dashboard, card grid, or promotional landing page.
-- Off-white background, light panoramic-art masthead with a white readability gradient and black header text, restrained gold section headings, and Nanjing University purple for links.
-- No cards, floating effects, or generic placeholders. Gradients are reserved for softening artwork and blending the masthead into the page.
-- Christian and Western esoteric art may appear only as restrained decorative context, never as the dominant content. Keep the two current images low-contrast, partially faded, behind page headings, and outside the reading measure. Do not add artwork to every page.
+- Off-white body background. The darker olive-grey artwork masthead follows the reference academic layout: 64 px square avatar, 18 px bold Overpass name with the Chinese name inline and no divider, and a 16 px regular tagline below. Header text remains black.
+- No cards, floating effects, generic placeholders, or decorative images behind page-body headings.
+- Christian and Western esoteric art may appear only as restrained decorative context, never as the dominant content. Keep artwork confined to the single shared masthead; page-body headings remain plain.
 - Body text should remain comfortable to read: 18 px on desktop and 17 px on mobile, with generous line height and bounded line lengths.
 - Preserve keyboard focus states, working navigation, mobile layouts, and reduced-motion support.
 - Update every page when changing shared navigation, contact details, affiliation, or footer text.
@@ -41,7 +41,7 @@ All navigation uses ordinary HTML links so that it works on GitHub Pages without
 - Migrated the original single-page homepage to five linked HTML pages.
 - Increased body, section, metadata, and mobile typography sizes for readability.
 - Added the completed NFIP POT–GPD course paper to the Research page, with the PDF and its `gpd_output.zip` data, figures, and audit-output supplement.
-- Added user-supplied artwork to the shared masthead and the About and Research headings; the other page bodies remain text-only.
+- Refined the shared masthead to match the reference academic typography and removed all page-heading artwork; only the darkened masthead image remains.
 - Moved Reading & Writing to a separate page at the end of the navigation.
 - Retained both versions of the machine-learning lecture notes with bilingual descriptions.
 - Verified the shared desktop and mobile layout before the multi-page release.
