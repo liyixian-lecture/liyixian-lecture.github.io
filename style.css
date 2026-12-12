@@ -12,7 +12,7 @@
   --muted: #62645e;
   --line: #dedfd8;
   --masthead: #e9e7df;
-  --masthead-ink: #171815;
+  --masthead-ink: #f8f7f1;
   --section: #a87526;
   --nju: #642580;
   --content: 1120px;
@@ -89,7 +89,7 @@ a:focus-visible { outline: 3px solid #d3a14d; outline-offset: 5px; }
   font-family: "Overpass", Arial, sans-serif; font-size: 16px;
   border-bottom: 1px solid transparent;
 }
-.nav a:hover, .nav a[aria-current="page"] { border-bottom-color: currentColor; color: #000; }
+.nav a:hover, .nav a[aria-current="page"] { border-bottom-color: currentColor; color: #fff; }
 
 main { padding-bottom: 80px; }
 .page-heading { padding: 42px 0 32px; }

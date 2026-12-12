@@ -29,7 +29,7 @@ All navigation uses ordinary HTML links so that it works on GitHub Pages without
 ## Design preferences
 
 - Understated academic and editorial presentation rather than a dashboard, card grid, or promotional landing page.
-- Off-white body background. The darker olive-grey artwork masthead follows the reference academic layout: 64 px square avatar, 18 px bold Overpass name with the Chinese name inline and no divider, and a 16 px regular tagline below. Header text remains black.
+- Off-white body background. The darker olive-grey artwork masthead follows the reference academic layout: 64 px square avatar, 18 px bold Overpass name with the Chinese name inline and no divider, and a 16 px regular tagline below. Header text is off-white for contrast against the montage.
 - No cards, floating effects, generic placeholders, or decorative images behind page-body headings.
 - Christian and Western esoteric art may appear only as restrained decorative context, never as the dominant content. Keep artwork confined to the single shared masthead; page-body headings remain plain.
 - Body text should remain comfortable to read: 18 px on desktop and 17 px on mobile, with generous line height and bounded line lengths.
