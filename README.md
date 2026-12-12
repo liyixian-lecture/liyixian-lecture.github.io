@@ -10,7 +10,7 @@ Static personal homepage for GitHub Pages. No build step is required. The shared
 - `activity.html` — Student organisations and campus service.
 - `reading.html` — Reading interests and writing practice; intentionally last in the navigation.
 - `style.css` — Shared typography, layout, navigation, responsive rules, and focus states.
-- `avatar.svg` — User-selected square artwork showing snowy mountains, travellers, and planets under a starry sky; also used as the favicon. It is an artistic personal mark, not a physical portrait.
+- `assets/167427997017525c713313c32c06627162dd082989b66eda3.jpg` — User-selected square artwork showing snowy mountains, travellers, and planets under a starry sky; used directly as the shared avatar and favicon. It is an artistic personal mark, not a physical portrait.
 - `assets/` — User-supplied artwork. The shared masthead is an equal-width montage of `99CAC03359C124AC02.jpg`, *The Blind in the Ditch*, `99AC843359C124AD39.jpg`, and `99EE743359C124AB1C.jpg`, darkened with an olive-grey overlay. Four panels appear in one row on desktop and in a two-by-two grid on mobile.
 
 All navigation uses ordinary HTML links so that it works on GitHub Pages without routing configuration or JavaScript.
